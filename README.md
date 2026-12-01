@@ -1,0 +1,1 @@
+uv run uvicorn ai_fastapi_server.main:app --reload
