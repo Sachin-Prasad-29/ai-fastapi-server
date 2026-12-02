@@ -13,7 +13,7 @@ app = FastAPI(
 )
 
 APP_ENV = os.getenv("APP_ENV", "development")
-AUTHOR = os.getenv("AUTHOR","sachin")
+AUTHOR = os.getenv("PROJECT_AUTHOR","sachin")
 
 
 @app.get("/")
