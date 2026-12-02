@@ -13,6 +13,7 @@ app = FastAPI(
 )
 
 APP_ENV = os.getenv("APP_ENV", "development")
+AUTHOR = os.getenv("AUTHOR","sachin")
 
 
 @app.get("/")
@@ -20,6 +21,7 @@ async def root():
     return {
         "message": "AI FastAPI Server is running",
         "environment": APP_ENV,
+        "author": AUTHOR,
     }
 
 
